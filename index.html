@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Portfolio</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <meta
+      name="description"
+      content="A portfolio website showcasing projects, skills, and experience."
+    />
+    <meta
+      name="keywords"
+      content="Portfolio, Developer, Projects, Skills, Experience, Contact"
+    />
+    <meta name="author" content="Subha" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="logo">Subha</div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="floating-element">⚡</div>
+      <div class="floating-element">🚀</div>
+      <div class="floating-element">💎</div>
+
+      <div class="hero-content">
+        <h1>Hello, I'm a Developer</h1>
+        <p class="subtitle">Creating Digital Experiences</p>
+        <p class="description">
+          I craft beautiful, functional websites and applications using modern
+          technologies. Passionate about clean code, user experience, and
+          bringing ideas to life.
+        </p>
+        <div class="cta-buttons">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="about-container">
+        <div class="about-content">
+          <h2>About Me</h2>
+          <p class="about-text">
+            I'm a passionate developer with a love for creating exceptional
+            digital experiences. With expertise in modern web technologies, I
+            transform ideas into reality through clean, efficient code and
+            thoughtful design.
+          </p>
+          <p class="about-text">
+            When I'm not coding, you'll find me exploring new technologies,
+            contributing to open-source projects, or sharing knowledge with the
+            developer community.
+          </p>
+
+          <div class="skills-grid" id="skills">
+            <div class="skill-item">
+              <div class="skill-icon">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M10 20.25c.5-1 1.5-1.5 2.5-1.5s2  .5 2.5 1.5" />
+                  <path
+                    d="M18 8a4 4 0 0 0-4-4h-1a4 4 0 0 0-4 4v8a4 4 0 0 0 4 4h1a4 4 0 0 0 4-4Z"
+                  />
+                  <path d="M6 8V6a2 2 0 0 1 2-2h1" />
+                </svg>
+              </div>
+              <span class="skill-name">Core Java</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M12 22c4-2 8-6 8-10 0-4-4-8-8-8s-8 4-8 8c0 4 4 8 8 8Z"
+                  />
+                  <path
+                    d="M12 11a3 3 0 0 0 3-3c0-2-2-3-3-3s-3 1-3 3a3 3 0 0 0 3 3Z"
+                  />
+                  <path d="M14 14c-1.5 2-4.5 2-6 0" />
+                </svg>
+              </div>
+              <span class="skill-name">Spring Boot</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <span class="skill-name">MySQL</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M12 12V6.5A2.5 2.5 0 0 1 14.5 4h0A2.5 2.5 0 0 1 17 6.5V12"
+                  />
+                  <path
+                    d="M12 12h-1.5A2.5 2.5 0 0 0 8 14.5v0A2.5 2.5 0 0 0 10.5 17H12"
+                  />
+                  <path
+                    d="M12 12V6.5a2.5 2.5 0 0 0-2.5-2.5h0A2.5 2.5 0 0 0 7 6.5V12"
+                  />
+                  <path
+                    d="M12 12h1.5A2.5 2.5 0 0 1 16 14.5v0a2.5 2.5 0 0 1-2.5 2.5H12"
+                  />
+                  <line x1="7" y1="12" x2="17" y2="12" />
+                  <line x1="12" y1="7" x2="12" y2="17" />
+                </svg>
+              </div>
+              <span class="skill-name">PostgreSQL</span>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-icon">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="18" cy="18" r="3"></circle>
+                  <circle cx="6" cy="6" r="3"></circle>
+                  <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                  <line x1="6" y1="9" x2="6" y2="21"></line>
+                </svg>
+              </div>
+              <span class="skill-name">Git</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M17.5 21a2.5 2.5 0 0 0 2.5-2.5c0-1.38-1.12-2.5-2.5-2.5s-2.5 1.12-2.5 2.5c0 1.38 1.12 2.5 2.5 2.5zM6.5 21a2.5 2.5 0 0 0 2.5-2.5c0-1.38-1.12-2.5-2.5-2.5S4 17.12 4 18.5c0 1.38 1.12 2.5 2.5 2.5zM12 16V3m0 13c-1.1 0-2-2-2-4s.9-4 2-4 2 2 2 4-.9 4-2 4z"
+                  />
+                </svg>
+              </div>
+              <span class="skill-name">Tailwind CSS</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <span class="skill-name">HTML/CSS</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                </svg>
+              </div>
+              <span class="skill-name">JavaScript</span>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-icon">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="12" r="2"></circle>
+                  <path
+                    d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14"
+                  ></path>
+                </svg>
+              </div>
+              <span class="skill-name">React</span>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-icon">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <span class="skill-name">Responsive</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-image">
+          <div class="profile-card">
+            <div class="profile-avatar">👨‍💻</div>
+            <h3>Full Stack Developer</h3>
+            <p>Crafting digital solutions with passion and precision</p>
+
+            <div class="profile-stats">
+              <div class="stat-item">
+                <span class="stat-number">3+</span>
+                <span class="stat-label">Projects</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">1</span>
+                <span class="stat-label">Years</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">50+</span>
+                <span class="stat-label">Commits</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="section-header">
+        <h2 class="section-title">Work Experience</h2>
+        <p class="section-subtitle">
+          My professional journey and key contributions.
+        </p>
+      </div>
+      <div class="experience-container">
+        <div class="experience-card">
+          <div class="experience-header">
+            <h4>Developer Intern</h4>
+            <span class="date">Dec 2024 - Present</span>
+          </div>
+          <p class="company-info">
+            IVAPLUS IT Solutions Pvt. Ltd. (FTBI, NIT Rourkela)
+          </p>
+          <ul>
+            <li>
+              Developed a secure login and registration system using JWT and
+              bcrypt for robust authentication.
+            </li>
+            <li>
+              Built dynamic React dashboards with protected routes and
+              implemented Role-Based Access Control (RBAC) using backend APIs in
+              Flask.
+            </li>
+            <li>
+              Created automated user management tools that successfully reduced
+              administrative workload.
+            </li>
+            <li>
+              Engineered role-based portals with React Hooks and React Router,
+              featuring token-based authentication and real-time data rendering.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+     <section class="projects" id="projects">
+      <div class="section-header">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">
+          A selection of my recent work showcasing my skills and experience.
+        </p>
+      </div>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-image">
+          <span class="project-icon">📝</span>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">MCQ Forge Platform</h3>
+          <p class="project-description">
+            A full-stack MCQ practice system with real-time scoring and
+            multi-level leaderboards. [cite_start]Features a session-based
+            architecture for isolated, repeatable test attempts and analytics.
+            [cite: 21, 23, 24]
+          </p>
+          <div class="project-tech">
+            <span class="tech-tag">Django</span>
+            <span class="tech-tag">PostgreSQL</span>
+            <span class="tech-tag">MySQL</span>
+            <span class="tech-tag">SQL</span>
+          </div>
+          <div class="project-links">
+            <a href="http://mcqforge.in" class="project-link" target="_blank">
+              <span>🔗</span> Live Demo
+            </a>
+            <a href="#" class="project-link"> <span>💻</span> GitHub </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <span class="project-icon">🔑</span>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">JWT Authentication API</h3>
+          <p class="project-description">
+            Designed a modular and secure backend authentication system using
+            Spring Security, JWT, and refresh tokens. [cite_start]Implemented
+            secure REST APIs with token-based session management. [cite: 13, 14,
+            17]
+          </p>
+          <div class="project-tech">
+            <span class="tech-tag">Spring Boot</span>
+            <span class="tech-tag">Spring Security</span>
+            <span class="tech-tag">JWT</span>
+            <span class="tech-tag">MySQL</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-link"> <span>🔗</span> Live Demo </a>
+            <a href="#" class="project-link"> <span>💻</span> GitHub </a>
+          </div>
+        </div>
+      </div>
+
+      
+
+      
+    </div>
+     </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-container">
+        <div class="section-header">
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">
+            Have a project in mind or just want to say hello? Feel free to send
+            me a message!
+          </p>
+        </div>
+
+        <form
+          id="contact-form"
+          class="contact-form"
+          action="https://api.web3forms.com/submit"
+          method="POST"
+        >
+          <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE" />
+
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" name="name" id="name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" name="email" id="email" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number (Optional)</label>
+            <input type="tel" name="phone" id="phone" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea name="message" id="message" required></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Message</button>
+          <p id="form-result"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-col">
+          <h4>Subha</h4>
+          <p>
+            A passionate developer crafting digital experiences with code and
+            creativity.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Follow Me</h4>
+          <div class="social-links">
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Twitter</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Subha. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
